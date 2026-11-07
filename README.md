@@ -1,7 +1,7 @@
 
 ### Hi, I'm Sameer 
 
-Data engineer focused on building automation systems and data pipelines.
+Data Engineer/Analyst focused on building automation systems and data pipelines.
 </br>
 I build with Python, Kafka, Airflow, dbt, and LangGraph and. 
 </br> 
