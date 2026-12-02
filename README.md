@@ -10,7 +10,7 @@ I write about what I learn along the way.
 **Featured projects:** Self-Healing Pipeline · Anomaly Engine · LLM Gateway
 
 
-Recently exploring Arch...
+Recently exploring Arch & Rust...
 
 <div align="center">
   
